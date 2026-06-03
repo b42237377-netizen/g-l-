@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7/24 Kusursuz Güvenlik | Profesyonel CCTV Montaj ve Altyapı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <svg>...</svg>
+                <span>GÜÇLÜ<span class="accent">GÜVENLİK</span></span>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <svg>...</svg>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Ana Sayfa</a></li>
+                <li><a href="#hesaplayici">Hesaplayıcı</a></li>
+                <li><a href="#neden-biz">Neden Biz?</a></li>
+                <li><a href="#surec">Süreç</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+            <a href="#iletisim" class="btn btn-primary nav-cta">Ücretsiz Keşif</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    7/24 Aktif Monitörleme
+                </div>
+                <h1>Kör Nokta Bırakmıyoruz: <span class="text-gradient">Kusursuz Güvenlik</span></h1>
+                <p class="hero-desc">Profesyonel kamera montajı, gizli altyapı çözümleri ve ultra HD gece görüşü sistemleriyle evinizi ve iş yerinizi tam koruma altına alıyoruz. Amatör işçiliğe son.</p>
+                <div class="hero-buttons">
+                    <a href="#iletisim" class="btn btn-primary btn-lg">Hemen Fiyat Al</a>
+                    <a href="#neden-biz" class="btn btn-secondary btn-lg">Çözümleri İncele</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Dekoratif bir kamera görseli veya animasyonlu element -->
+                <div class="camera-illustration">
+                    <div class="camera-body"></div>
+                    <div class="camera-lens"></div>
+                    <div class="scan-line"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <section class="section" id="hesaplayici">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kamera İhtiyacınızı <span class="text-gradient">Anında Öğrenin</span></h2>
+                <p>Alan tipinizi ve büyüklüğünü seçin, size özel tahmini kamera sayısını ve maliyet aralığını görün.</p>
+            </div>
+            <div class="calculator-card card">
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="mekan-tipi">Mekan Tipi</label>
+                        <select id="mekan-tipi" class="form-control">
+                            <option value="ev">Ev / Apartman</option>
+                            <option value="isyeri">Ofis / İş Yeri</option>
+                            <option value="villa">Villa / Müstakil</option>
+                            <option value="fabrika">Fabrika / Depo</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="alan-buyuklugu">Alan Büyüklüğü (m²)</label>
+                        <input type="number" id="alan-buyuklugu" class="form-control" placeholder="Örn: 120" min="10" value="100">
+                    </div>
+                    <div class="form-group">
+                        <label for="kat-sayisi">Kat Sayısı (Opsiyonel)</label>
+                        <input type="number" id="kat-sayisi" class="form-control" placeholder="1" min="1" value="1">
+                    </div>
+                </div>
+                <div class="calculator-result" id="calculatorResult">
+                    <div class="result-icon">
+                        <svg>...</svg>
+                    </div>
+                    <div class="result-text">
+                        <span class="result-label">Tahmini Kamera İhtiyacı</span>
+                        <span class="result-value" id="resultValue">3</span>
+                        <span class="result-sublabel">adet profesyonel IP kamera</span>
+                    </div>
+                    <div class="result-detail">
+                        <p>Maliyet Aralığı: <strong id="costRange">₺12.000 - ₺18.000</strong></p>
+                        <p class="result-note">*Bu fiyatlar cihaz ve montajı kapsayan tahmini başlangıç fiyatlarıdır. Net fiyat için keşif gereklidir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="neden-biz">
+        <div class="container">
+            <div class="section-header">
+                <h2>Neden <span class="text-gradient">Bizi Tercih Etmelisiniz?</span></h2>
+                <p>Sıradan bir kamera kurulumundan fazlasını sunuyoruz. Her detayda profesyonelliği hissedin.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="value-card card">
+                    <div class="value-icon">
+                        <svg>...</svg>
+                    </div>
+                    <h3>Kusursuz Montaj & Sıfır Kablo Kirliliği</h3>
+                    <p>Tüm kablolar duvar içinden veya özel kanallarla gizlenir. Montaj sonrası tek bir kablo görmezsiniz. Estetik ve güvenlik bir arada.</p>
+                    <ul class="value-list">
+                        <li>Gizli altyapı çözümleri</li>
+                        <li>Temiz işçilik garantisi</li>
+                        <li>Boya sonrası iz bırakmama</li>
+                    </ul>
+                </div>
+                <div class="value-card card">
+                    <div class="value-icon value-icon-amber">
+                        <svg>...</svg>
+                    </div>
+                    <h3>Ultra HD Gece Görüşü</h3>
+                    <p>Zifiri karanlıkta bile net görüntü. Yüz tanıma ve plaka okuma özelliğine sahip, renkli gece görüşü kameralar ile gece gündüz fark etmez.</p>
+                    <ul class="value-list">
+                        <li>4K Ultra HD çözünürlük</li>
+                        <li>Renkli gece görüşü (ColorVu)</li>
+                        <li>50 metre IR mesafe</li>
+                    </ul>
+                </div>
+                <div class="value-card card">
+                    <div class="value-icon value-icon-green">
+                        <svg>...</svg>
+                    </div>
+                    <h3>Mobil Canlı Takip</h3>
+                    <p>Dünyanın her yerinden, internete bağlı her cihazdan canlı ve kayıtlı görüntülere erişin. Anlık hareket alarmı ve iki yönlü ses.</p>
+                    <ul class="value-list">
+                        <li>iOS & Android uygulama</li>
+                        <li>Bulut veya NVR kayıt</li>
+                        <li>Anlık bildirim & alarm</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="surec">
+        <div class="container">
+            <div class="section-header">
+                <h2>Profesyonel <span class="text-gradient">Süreç</span></h2>
+                <p>Keşiften kuruluma kadar şeffaf ve hızlı bir iş akışı.</p>
+            </div>
+            <div class="workflow">
+                <div class="workflow-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Ücretsiz Keşif</h3>
+                        <p>Alanınızı yerinde inceliyor, risk noktalarını tespit ediyor ve size özel öneriler sunuyoruz.</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Projelendirme</h3>
+                        <p>Kamera yerleşim planı, kablo güzergahı haritası ve ekipman listesi hazırlanır. Onayınız alınır.</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Hızlı Kurulum</h3>
+                        <p>Profesyonel ekibimiz, belirlenen gün ve saatte montajı tamamlar. Test ve kalite kontrolü yapılır.</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>7/24 Destek</h3>
+                        <p>Kurulum sonrası uzaktan destek, bakım ve garanti hizmetlerimizle her zaman yanınızdayız.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="iletisim">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Hemen <span class="text-gradient">Ücretsiz Keşif</span> Randevusu Alın</h2>
+                    <p>Formu doldurun, uzman ekibimiz 24 saat içinde size ulaşsın. Güvenliğinizi ertelemeyin.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg>...</svg>
+                            <span>+90 555 123 45 67</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg>...</svg>
+                            <span>info@GÜÇLÜ GÜVENLİK.com.tr</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg>...</svg>
+                            <span>İstanbul, Türkiye</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper card">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="ad">Ad Soyad</label>
+                                <input type="text" id="ad" class="form-control" placeholder="Adınız Soyadınız">
+                                <span class="error-message" id="adError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefon">Telefon</label>
+                                <input type="tel" id="telefon" class="form-control" placeholder="05XX XXX XX XX">
+                                <span class="error-message" id="telefonError"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="adres">Adres / Semt</label>
+                            <input type="text" id="adres" class="form-control" placeholder="Bulunduğunuz semt veya adres">
+                            <span class="error-message" id="adresError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="mesaj">Mesaj (Opsiyonel)</label>
+                            <textarea id="mesaj" class="form-control" rows="4" placeholder="Eklemek istediğiniz detaylar..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-lg">Ücretsiz Keşif Talep Et</button>
+                    </form>
+                    <div class="success-message" id="successMessage">
+                        <div class="success-icon">
+                            <svg>...</svg>
+                        </div>
+                        <h3>Talebiniz Alındı!</h3>
+                        <p>Size en kısa sürede dönüş yapacağız.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg>...</svg>
+                        <span>GÜÇLÜ<span class="accent">GÜVENLİK</span></span>
+                    </a>
+                    <p>7/24 kesintisiz güvenlik çözümleri. Profesyonel montaj, kusursuz altyapı.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="#hero">Ana Sayfa</a></li>
+                        <li><a href="#hesaplayici">Hesaplayıcı</a></li>
+                        <li><a href="#neden-biz">Hizmetlerimiz</a></li>
+                        <li><a href="#iletisim">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>İletişim</h4>
+                    <p>+0531 482 41 09</p>
+                    <p>info@GUCLUGUVENLİK.com.tr</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Bizi Takip Edin</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><svg>...</svg></a>
+                        <a href="#" aria-label="Instagram"><svg>...</svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg>...</svg></a>
+                        <a href="#" aria-label="Twitter"><svg>...</svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> Güçlü güvenlik. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
